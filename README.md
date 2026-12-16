@@ -6,27 +6,39 @@ Coding guidelines tell an assistant how to write code. These tell it how to work
 
 ## Install
 
-**Claude Code plugin (recommended).** In Claude Code, add the marketplace:
+### Claude (claude.ai or the desktop app) - no terminal
+
+1. Download [`dist/sergey-guidelines.zip`](https://github.com/Oneklix/sergey-guidelines/raw/main/dist/sergey-guidelines.zip).
+2. In Claude open **Settings → Capabilities → Skills** and upload the zip.
+3. Turn the skill on. Claude will use it when you work on company tasks.
+
+After the skill is updated here, download the zip again and upload it in place of the old one.
+
+### ChatGPT - no terminal
+
+1. Open [`chatgpt/instructions.md`](chatgpt/instructions.md) and copy all of it.
+2. Paste it into the **Instructions** of a Project or of your own GPT.
+
+For the small **Custom instructions** box in Settings → Personalization, use the one-paragraph [`chatgpt/instructions-short.md`](chatgpt/instructions-short.md) instead.
+
+### Any other assistant
+
+Paste `chatgpt/instructions.md` into its system prompt or custom instructions.
+
+### Claude Code - for developers
+
+In Claude Code, add the marketplace and install the plugin:
 
 ```
 /plugin marketplace add Oneklix/sergey-guidelines
-```
-
-Then install the plugin:
-
-```
 /plugin install sergey-guidelines@sergey-guidelines
 ```
 
-The skill is then available in all your projects and updates with the repo.
-
-**One command, without the plugin system:**
+Or with one command, without the plugin system:
 
 ```bash
 mkdir -p ~/.claude/skills/sergey-guidelines && curl -fsSL https://raw.githubusercontent.com/Oneklix/sergey-guidelines/main/skills/sergey-guidelines/SKILL.md -o ~/.claude/skills/sergey-guidelines/SKILL.md
 ```
-
-**Claude.ai, ChatGPT and other assistants.** Paste the contents of `skills/sergey-guidelines/SKILL.md` into custom instructions, a project prompt or a skill upload.
 
 ## What is inside
 
