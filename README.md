@@ -42,3 +42,7 @@ mkdir -p ~/.claude/skills/sergey-guidelines && curl -fsSL https://raw.githubuser
 | Technical work for a non-engineer | commands that cannot be pasted and run |
 | Building software for a non-engineer | unreviewed code, over-engineering, vague reports |
 | Production and servers | releases without staging or tests, work done as root |
+
+## License
+
+MIT

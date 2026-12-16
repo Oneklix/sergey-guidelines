@@ -5,6 +5,15 @@
   "author": {
     "name": "Oneklix"
   },
-  "keywords": ["guidelines", "ceo", "founder", "executive", "workflow"],
-  "skills": ["./skills/sergey-guidelines"]
+  "keywords": [
+    "guidelines",
+    "ceo",
+    "founder",
+    "executive",
+    "workflow"
+  ],
+  "skills": [
+    "./skills/sergey-guidelines"
+  ],
+  "license": "MIT"
 }
