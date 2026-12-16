@@ -1,0 +1,29 @@
+{
+  "name": "sergey-guidelines",
+  "owner": {
+    "name": "Oneklix"
+  },
+  "metadata": {
+    "description": "Working rules for an AI assistant that reports to a founder, CEO or senior executive who is not an engineer",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sergey-guidelines",
+      "source": "./",
+      "description": "How an AI assistant should work for a founder or CEO: short verified answers, exact state of work, second opinion on code, staging and tests before production, never root",
+      "version": "1.0.0",
+      "author": {
+        "name": "Oneklix"
+      },
+      "keywords": [
+        "guidelines",
+        "ceo",
+        "founder",
+        "executive",
+        "workflow"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "sergey-guidelines",
+  "description": "Working rules for an AI assistant that reports to a founder, CEO or senior executive who is not an engineer",
+  "version": "1.0.0",
+  "author": {
+    "name": "Oneklix"
+  },
+  "keywords": ["guidelines", "ceo", "founder", "executive", "workflow"],
+  "skills": ["./skills/sergey-guidelines"]
+}
