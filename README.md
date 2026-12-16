@@ -6,6 +6,19 @@ Coding guidelines tell an assistant how to write code. These tell it how to work
 
 ## Install
 
+### Fastest: ask your AI to do it
+
+Copy this into Claude, ChatGPT or any other assistant:
+
+```
+Set up the "sergey-guidelines" skill for me: https://github.com/Oneklix/sergey-guidelines
+Read the README there and use the install method that fits you.
+If you can install skills or plugins yourself, install it.
+If you cannot, read https://raw.githubusercontent.com/Oneklix/sergey-guidelines/main/skills/sergey-guidelines/SKILL.md, follow those rules for the rest of this conversation, and tell me in three steps how to make them permanent in your settings.
+```
+
+A coding agent (Claude Code, Codex and similar) installs it. A chat assistant with web access reads the rules, applies them in that chat and tells you where to paste them so they stay. If your assistant cannot open links, use one of the manual ways below.
+
 ### Claude (claude.ai or the desktop app) - no terminal
 
 1. Download [`dist/sergey-guidelines.zip`](https://github.com/Oneklix/sergey-guidelines/raw/main/dist/sergey-guidelines.zip).
